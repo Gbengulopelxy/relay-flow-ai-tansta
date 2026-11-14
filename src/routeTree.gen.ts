@@ -16,11 +16,13 @@ import { Route as FaqRouteImport } from './routes/faq'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RevenueCalculatorRouteImport } from './routes/revenue-calculator'
 import { Route as ServicesRouteImport } from './routes/services'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogLocalSeoRouteImport } from './routes/blog/local-seo'
 import { Route as BlogMemoryVsSystemsRouteImport } from './routes/blog/memory-vs-systems'
 import { Route as BlogMissedCallsRouteImport } from './routes/blog/missed-calls'
 import { Route as BlogSmartWebsitesRouteImport } from './routes/blog/smart-websites'
 import { Route as BlogWhatDoesAWebDesignerDoRouteImport } from './routes/blog/what-does-a-web-designer-do'
+import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as ServicesAiVoiceAgentRouteImport } from './routes/services/ai-voice-agent'
 import { Route as ServicesConversationalChatBotRouteImport } from './routes/services/conversational-chat-bot'
 import { Route as ServicesIndustriesWeServeRouteImport } from './routes/services/industries-we-serve'
@@ -64,6 +66,11 @@ const ServicesRoute = ServicesRouteImport.update({
   path: '/services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => BlogRoute,
+} as any)
 const BlogLocalSeoRoute = BlogLocalSeoRouteImport.update({
   id: '/local-seo',
   path: '/local-seo',
@@ -90,6 +97,11 @@ const BlogWhatDoesAWebDesignerDoRoute =
     path: '/what-does-a-web-designer-do',
     getParentRoute: () => BlogRoute,
   } as any)
+const ServicesIndexRoute = ServicesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ServicesRoute,
+} as any)
 const ServicesAiVoiceAgentRoute = ServicesAiVoiceAgentRouteImport.update({
   id: '/ai-voice-agent',
   path: '/ai-voice-agent',
@@ -151,15 +163,15 @@ export interface FileRoutesByFullPath {
   '/services/missed-call-text-back': typeof ServicesMissedCallTextBackRoute
   '/services/reputation-management': typeof ServicesReputationManagementRoute
   '/services/smart-website': typeof ServicesSmartWebsiteRoute
+  '/blog/': typeof BlogIndexRoute
+  '/services/': typeof ServicesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/blog': typeof BlogRouteWithChildren
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/revenue-calculator': typeof RevenueCalculatorRoute
-  '/services': typeof ServicesRouteWithChildren
   '/blog/local-seo': typeof BlogLocalSeoRoute
   '/blog/memory-vs-systems': typeof BlogMemoryVsSystemsRoute
   '/blog/missed-calls': typeof BlogMissedCallsRoute
@@ -172,6 +184,8 @@ export interface FileRoutesByTo {
   '/services/missed-call-text-back': typeof ServicesMissedCallTextBackRoute
   '/services/reputation-management': typeof ServicesReputationManagementRoute
   '/services/smart-website': typeof ServicesSmartWebsiteRoute
+  '/blog': typeof BlogIndexRoute
+  '/services': typeof ServicesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -194,6 +208,8 @@ export interface FileRoutesById {
   '/services/missed-call-text-back': typeof ServicesMissedCallTextBackRoute
   '/services/reputation-management': typeof ServicesReputationManagementRoute
   '/services/smart-website': typeof ServicesSmartWebsiteRoute
+  '/blog/': typeof BlogIndexRoute
+  '/services/': typeof ServicesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -217,15 +233,15 @@ export interface FileRouteTypes {
     | '/services/missed-call-text-back'
     | '/services/reputation-management'
     | '/services/smart-website'
+    | '/blog/'
+    | '/services/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/blog'
     | '/contact'
     | '/faq'
     | '/privacy-policy'
     | '/revenue-calculator'
-    | '/services'
     | '/blog/local-seo'
     | '/blog/memory-vs-systems'
     | '/blog/missed-calls'
@@ -238,6 +254,8 @@ export interface FileRouteTypes {
     | '/services/missed-call-text-back'
     | '/services/reputation-management'
     | '/services/smart-website'
+    | '/blog'
+    | '/services'
   id:
     | '__root__'
     | '/'
@@ -259,6 +277,8 @@ export interface FileRouteTypes {
     | '/services/missed-call-text-back'
     | '/services/reputation-management'
     | '/services/smart-website'
+    | '/blog/'
+    | '/services/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -322,6 +342,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/': {
+      id: '/blog/'
+      path: '/'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof BlogRoute
+    }
     '/blog/local-seo': {
       id: '/blog/local-seo'
       path: '/local-seo'
@@ -356,6 +383,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/blog/what-does-a-web-designer-do'
       preLoaderRoute: typeof BlogWhatDoesAWebDesignerDoRouteImport
       parentRoute: typeof BlogRoute
+    }
+    '/services/': {
+      id: '/services/'
+      path: '/'
+      fullPath: '/services/'
+      preLoaderRoute: typeof ServicesIndexRouteImport
+      parentRoute: typeof ServicesRoute
     }
     '/services/ai-voice-agent': {
       id: '/services/ai-voice-agent'
@@ -415,6 +449,7 @@ interface BlogRouteChildren {
   BlogMissedCallsRoute: typeof BlogMissedCallsRoute
   BlogSmartWebsitesRoute: typeof BlogSmartWebsitesRoute
   BlogWhatDoesAWebDesignerDoRoute: typeof BlogWhatDoesAWebDesignerDoRoute
+  BlogIndexRoute: typeof BlogIndexRoute
 }
 
 const BlogRouteChildren: BlogRouteChildren = {
@@ -423,6 +458,7 @@ const BlogRouteChildren: BlogRouteChildren = {
   BlogMissedCallsRoute: BlogMissedCallsRoute,
   BlogSmartWebsitesRoute: BlogSmartWebsitesRoute,
   BlogWhatDoesAWebDesignerDoRoute: BlogWhatDoesAWebDesignerDoRoute,
+  BlogIndexRoute: BlogIndexRoute,
 }
 
 const BlogRouteWithChildren = BlogRoute._addFileChildren(BlogRouteChildren)
@@ -435,6 +471,7 @@ interface ServicesRouteChildren {
   ServicesMissedCallTextBackRoute: typeof ServicesMissedCallTextBackRoute
   ServicesReputationManagementRoute: typeof ServicesReputationManagementRoute
   ServicesSmartWebsiteRoute: typeof ServicesSmartWebsiteRoute
+  ServicesIndexRoute: typeof ServicesIndexRoute
 }
 
 const ServicesRouteChildren: ServicesRouteChildren = {
@@ -445,6 +482,7 @@ const ServicesRouteChildren: ServicesRouteChildren = {
   ServicesMissedCallTextBackRoute: ServicesMissedCallTextBackRoute,
   ServicesReputationManagementRoute: ServicesReputationManagementRoute,
   ServicesSmartWebsiteRoute: ServicesSmartWebsiteRoute,
+  ServicesIndexRoute: ServicesIndexRoute,
 }
 
 const ServicesRouteWithChildren = ServicesRoute._addFileChildren(

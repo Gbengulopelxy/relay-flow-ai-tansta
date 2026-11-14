@@ -1,6 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Services from "@/pages/Services";
+import { createFileRoute, Outlet } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/services")({
-  component: Services,
+  component: () => <Outlet />,
 });
