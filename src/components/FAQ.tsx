@@ -70,12 +70,23 @@ const faqs = [
   {
     question: "What does your social media management service include?",
     answer:
-      "Our social media management focuses on Facebook, Instagram, and LinkedIn. We create an AI clone of your business that looks and sounds exactly like you, talking in your voice and communicating with your audience authentically. We build a complete 30-day content calendar based on the real use cases for your business, and we manage the backend for you, including auto-response to comments and direct messages. It's a full social media package, not just scheduled posts.",
+      "Our social media management focuses on Instagram, Facebook, and TikTok. We create an AI clone of your business that looks and sounds exactly like you, talking in your voice and communicating with your audience authentically. Beyond the AI clone, we also design scroll-stopping carousel posts and static image posts tailored to your brand. We build a complete 30-day content calendar based on the real use cases for your business, mixing AI clone content, carousels, and static images, and we manage the backend for you, including auto-response to comments and direct messages. It's a full social media package, not just scheduled posts.",
   },
   {
     question: "What is an AI clone and how does it represent my business?",
     answer:
-      "An AI clone is a digital version of your business trained to look and sound exactly like you. It speaks in your voice, reflects your brand personality, and communicates with your audience across Facebook, Instagram, and LinkedIn as if you were personally responding. Your followers get a consistent, authentic presence that builds trust, without you spending hours a day on your phone.",
+      "An AI clone is a digital version of your business trained to look and sound exactly like you. It speaks in your voice, reflects your brand personality, and communicates with your audience across Instagram, Facebook, and TikTok as if you were personally responding. Your followers get a consistent, authentic presence that builds trust, without you spending hours a day on your phone.",
+  },
+  {
+    question:
+      "Do you also create carousel and static image posts, or just the AI clone?",
+    answer:
+      "Both. The AI clone is powerful, but a strong feed needs variety. We design scroll-stopping carousel posts that swipe through multiple panels to tell a story or break down a tip, and polished static image posts that showcase your services, customer wins, and promotions. Every piece is branded, on-message, and built to stop the scroll on Instagram, Facebook, and TikTok.",
+  },
+  {
+    question: "How do the AI clone, carousels, and static images fit together?",
+    answer:
+      "They work together. Your 30-day content calendar is a deliberate mix of AI clone content, carousel posts, and static images, each serving a different purpose. The AI clone handles authentic, conversational engagement. Carousels educate and keep people swiping. Static images grab attention and drive action. The combination keeps your feed fresh, varied, and impossible to scroll past.",
   },
   {
     question: "Do you offer a guarantee on your social media management?",
