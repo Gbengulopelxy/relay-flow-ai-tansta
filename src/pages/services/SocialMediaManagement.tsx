@@ -28,11 +28,11 @@ const SocialMediaManagement = () => {
         />
         <div className="container mx-auto px-4 relative z-20 text-center max-w-4xl">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight [text-shadow:_0_1px_3px_rgba(0,0,0,0.5)]">
-            Your Brand, Everywhere—On Autopilot
+            Your Brand Everywhere, On Autopilot
           </h1>
           <p className="text-xl text-white/90 mb-10 [text-shadow:_0_1px_3px_rgba(0,0,0,0.5)]">
             We manage your Facebook, Instagram, and LinkedIn presence with an AI
-            clone of your business—posting, talking in your voice, and engaging
+            clone of your business, posting, talking in your voice, and engaging
             your audience while you focus on running things.
           </p>
           <Button
@@ -56,7 +56,7 @@ const SocialMediaManagement = () => {
               <div className="space-y-6 text-lg text-gray-600 leading-relaxed">
                 <p>
                   Most business owners know they should be active on social
-                  media—but between serving customers and running operations,
+                  media, but between serving customers and running operations,
                   there's never enough time. That's where we come in.
                 </p>
                 <p>
@@ -68,7 +68,7 @@ const SocialMediaManagement = () => {
                 </p>
                 <p>
                   Your audience gets a consistent, authentic presence that
-                  builds trust and keeps them engaged—without you spending
+                  builds trust and keeps them engaged, without you spending
                   hours a day glued to your phone.
                 </p>
               </div>
@@ -115,7 +115,7 @@ const SocialMediaManagement = () => {
                   matter to your customers.
                 </p>
                 <p>
-                  Every post is planned with purpose—showcasing your services,
+                  Every post is planned with purpose, showcasing your services,
                   sharing customer wins, answering common questions, and driving
                   real engagement. You'll always know what's going out, when,
                   and why.
@@ -166,8 +166,8 @@ const SocialMediaManagement = () => {
                   As part of your social media package, we manage the backend
                   with <strong>auto-response to comments and DMs</strong>. Your
                   AI clone engages every interaction promptly, answers
-                  questions, qualifies leads, and keeps your audience
-                  warm—24/7.
+                  questions, qualifies leads, and keeps your audience warm,
+                  24/7.
                 </p>
                 <p>
                   You get the credit for being responsive and attentive, while

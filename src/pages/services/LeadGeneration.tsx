@@ -32,7 +32,7 @@ const LeadGeneration = () => {
           </h1>
           <p className="text-xl text-white/90 mb-10 [text-shadow:_0_1px_3px_rgba(0,0,0,0.5)]">
             We run Meta ads that put your business in front of the right people
-            on Facebook and Instagram—and turn that attention into a steady
+            on Facebook and Instagram, and turn that attention into a steady
             stream of qualified leads.
           </p>
           <Button
@@ -56,8 +56,8 @@ const LeadGeneration = () => {
               <div className="space-y-6 text-lg text-gray-600 leading-relaxed">
                 <p>
                   Running ads yourself often means burning money on clicks that
-                  never turn into customers. The problem isn't the platform—it's
-                  the targeting, the creative, and the follow-up.
+                  never turn into customers. The problem isn't the platform,
+                  it's the targeting, the creative, and the follow-up.
                 </p>
                 <p>
                   We run <strong>Meta ads</strong> across Facebook and Instagram
@@ -114,9 +114,9 @@ const LeadGeneration = () => {
                 </p>
                 <p>
                   From writing the ad copy and designing the creative to
-                  launching the campaign and optimising it as the data comes
-                  in, we manage the entire process. You simply receive the
-                  leads and focus on closing them.
+                  launching the campaign and optimising it as the data comes in,
+                  we manage the entire process. You simply receive the leads and
+                  focus on closing them.
                 </p>
               </div>
 
