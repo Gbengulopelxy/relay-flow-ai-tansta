@@ -26,10 +26,12 @@ import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as ServicesAiVoiceAgentRouteImport } from './routes/services/ai-voice-agent'
 import { Route as ServicesConversationalChatBotRouteImport } from './routes/services/conversational-chat-bot'
 import { Route as ServicesIndustriesWeServeRouteImport } from './routes/services/industries-we-serve'
+import { Route as ServicesLeadGenerationRouteImport } from './routes/services/lead-generation'
 import { Route as ServicesLeadReactivationRouteImport } from './routes/services/lead-reactivation'
 import { Route as ServicesMissedCallTextBackRouteImport } from './routes/services/missed-call-text-back'
 import { Route as ServicesReputationManagementRouteImport } from './routes/services/reputation-management'
 import { Route as ServicesSmartWebsiteRouteImport } from './routes/services/smart-website'
+import { Route as ServicesSocialMediaManagementRouteImport } from './routes/services/social-media-management'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -119,6 +121,11 @@ const ServicesIndustriesWeServeRoute =
     path: '/industries-we-serve',
     getParentRoute: () => ServicesRoute,
   } as any)
+const ServicesLeadGenerationRoute = ServicesLeadGenerationRouteImport.update({
+  id: '/lead-generation',
+  path: '/lead-generation',
+  getParentRoute: () => ServicesRoute,
+} as any)
 const ServicesLeadReactivationRoute =
   ServicesLeadReactivationRouteImport.update({
     id: '/lead-reactivation',
@@ -142,6 +149,12 @@ const ServicesSmartWebsiteRoute = ServicesSmartWebsiteRouteImport.update({
   path: '/smart-website',
   getParentRoute: () => ServicesRoute,
 } as any)
+const ServicesSocialMediaManagementRoute =
+  ServicesSocialMediaManagementRouteImport.update({
+    id: '/social-media-management',
+    path: '/social-media-management',
+    getParentRoute: () => ServicesRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -159,10 +172,12 @@ export interface FileRoutesByFullPath {
   '/services/ai-voice-agent': typeof ServicesAiVoiceAgentRoute
   '/services/conversational-chat-bot': typeof ServicesConversationalChatBotRoute
   '/services/industries-we-serve': typeof ServicesIndustriesWeServeRoute
+  '/services/lead-generation': typeof ServicesLeadGenerationRoute
   '/services/lead-reactivation': typeof ServicesLeadReactivationRoute
   '/services/missed-call-text-back': typeof ServicesMissedCallTextBackRoute
   '/services/reputation-management': typeof ServicesReputationManagementRoute
   '/services/smart-website': typeof ServicesSmartWebsiteRoute
+  '/services/social-media-management': typeof ServicesSocialMediaManagementRoute
   '/blog/': typeof BlogIndexRoute
   '/services/': typeof ServicesIndexRoute
 }
@@ -180,10 +195,12 @@ export interface FileRoutesByTo {
   '/services/ai-voice-agent': typeof ServicesAiVoiceAgentRoute
   '/services/conversational-chat-bot': typeof ServicesConversationalChatBotRoute
   '/services/industries-we-serve': typeof ServicesIndustriesWeServeRoute
+  '/services/lead-generation': typeof ServicesLeadGenerationRoute
   '/services/lead-reactivation': typeof ServicesLeadReactivationRoute
   '/services/missed-call-text-back': typeof ServicesMissedCallTextBackRoute
   '/services/reputation-management': typeof ServicesReputationManagementRoute
   '/services/smart-website': typeof ServicesSmartWebsiteRoute
+  '/services/social-media-management': typeof ServicesSocialMediaManagementRoute
   '/blog': typeof BlogIndexRoute
   '/services': typeof ServicesIndexRoute
 }
@@ -204,10 +221,12 @@ export interface FileRoutesById {
   '/services/ai-voice-agent': typeof ServicesAiVoiceAgentRoute
   '/services/conversational-chat-bot': typeof ServicesConversationalChatBotRoute
   '/services/industries-we-serve': typeof ServicesIndustriesWeServeRoute
+  '/services/lead-generation': typeof ServicesLeadGenerationRoute
   '/services/lead-reactivation': typeof ServicesLeadReactivationRoute
   '/services/missed-call-text-back': typeof ServicesMissedCallTextBackRoute
   '/services/reputation-management': typeof ServicesReputationManagementRoute
   '/services/smart-website': typeof ServicesSmartWebsiteRoute
+  '/services/social-media-management': typeof ServicesSocialMediaManagementRoute
   '/blog/': typeof BlogIndexRoute
   '/services/': typeof ServicesIndexRoute
 }
@@ -229,10 +248,12 @@ export interface FileRouteTypes {
     | '/services/ai-voice-agent'
     | '/services/conversational-chat-bot'
     | '/services/industries-we-serve'
+    | '/services/lead-generation'
     | '/services/lead-reactivation'
     | '/services/missed-call-text-back'
     | '/services/reputation-management'
     | '/services/smart-website'
+    | '/services/social-media-management'
     | '/blog/'
     | '/services/'
   fileRoutesByTo: FileRoutesByTo
@@ -250,10 +271,12 @@ export interface FileRouteTypes {
     | '/services/ai-voice-agent'
     | '/services/conversational-chat-bot'
     | '/services/industries-we-serve'
+    | '/services/lead-generation'
     | '/services/lead-reactivation'
     | '/services/missed-call-text-back'
     | '/services/reputation-management'
     | '/services/smart-website'
+    | '/services/social-media-management'
     | '/blog'
     | '/services'
   id:
@@ -273,10 +296,12 @@ export interface FileRouteTypes {
     | '/services/ai-voice-agent'
     | '/services/conversational-chat-bot'
     | '/services/industries-we-serve'
+    | '/services/lead-generation'
     | '/services/lead-reactivation'
     | '/services/missed-call-text-back'
     | '/services/reputation-management'
     | '/services/smart-website'
+    | '/services/social-media-management'
     | '/blog/'
     | '/services/'
   fileRoutesById: FileRoutesById
@@ -412,6 +437,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesIndustriesWeServeRouteImport
       parentRoute: typeof ServicesRoute
     }
+    '/services/lead-generation': {
+      id: '/services/lead-generation'
+      path: '/lead-generation'
+      fullPath: '/services/lead-generation'
+      preLoaderRoute: typeof ServicesLeadGenerationRouteImport
+      parentRoute: typeof ServicesRoute
+    }
     '/services/lead-reactivation': {
       id: '/services/lead-reactivation'
       path: '/lead-reactivation'
@@ -438,6 +470,13 @@ declare module '@tanstack/react-router' {
       path: '/smart-website'
       fullPath: '/services/smart-website'
       preLoaderRoute: typeof ServicesSmartWebsiteRouteImport
+      parentRoute: typeof ServicesRoute
+    }
+    '/services/social-media-management': {
+      id: '/services/social-media-management'
+      path: '/social-media-management'
+      fullPath: '/services/social-media-management'
+      preLoaderRoute: typeof ServicesSocialMediaManagementRouteImport
       parentRoute: typeof ServicesRoute
     }
   }
@@ -467,10 +506,12 @@ interface ServicesRouteChildren {
   ServicesAiVoiceAgentRoute: typeof ServicesAiVoiceAgentRoute
   ServicesConversationalChatBotRoute: typeof ServicesConversationalChatBotRoute
   ServicesIndustriesWeServeRoute: typeof ServicesIndustriesWeServeRoute
+  ServicesLeadGenerationRoute: typeof ServicesLeadGenerationRoute
   ServicesLeadReactivationRoute: typeof ServicesLeadReactivationRoute
   ServicesMissedCallTextBackRoute: typeof ServicesMissedCallTextBackRoute
   ServicesReputationManagementRoute: typeof ServicesReputationManagementRoute
   ServicesSmartWebsiteRoute: typeof ServicesSmartWebsiteRoute
+  ServicesSocialMediaManagementRoute: typeof ServicesSocialMediaManagementRoute
   ServicesIndexRoute: typeof ServicesIndexRoute
 }
 
@@ -478,10 +519,12 @@ const ServicesRouteChildren: ServicesRouteChildren = {
   ServicesAiVoiceAgentRoute: ServicesAiVoiceAgentRoute,
   ServicesConversationalChatBotRoute: ServicesConversationalChatBotRoute,
   ServicesIndustriesWeServeRoute: ServicesIndustriesWeServeRoute,
+  ServicesLeadGenerationRoute: ServicesLeadGenerationRoute,
   ServicesLeadReactivationRoute: ServicesLeadReactivationRoute,
   ServicesMissedCallTextBackRoute: ServicesMissedCallTextBackRoute,
   ServicesReputationManagementRoute: ServicesReputationManagementRoute,
   ServicesSmartWebsiteRoute: ServicesSmartWebsiteRoute,
+  ServicesSocialMediaManagementRoute: ServicesSocialMediaManagementRoute,
   ServicesIndexRoute: ServicesIndexRoute,
 }
 

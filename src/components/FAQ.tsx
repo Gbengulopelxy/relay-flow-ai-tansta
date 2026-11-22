@@ -67,6 +67,36 @@ const faqs = [
     answer:
       "Simply book your free 30-minute strategy consultation using the link on our Contact or Home page. We'll spend that time understanding your business and identifying the biggest opportunities. If you're a good fit for what we offer, we'll propose a tailored plan. If you're not quite ready, we'll tell you that too - and point you in the right direction. No pressure, ever.",
   },
+  {
+    question:
+      "What does your social media management service include?",
+    answer:
+      "Our social media management focuses on Facebook, Instagram, and LinkedIn. We create an AI clone of your business that looks and sounds exactly like you—talking in your voice and communicating with your audience authentically. We build a complete 30-day content calendar based on the real use cases for your business, and we manage the backend for you, including auto-response to comments and direct messages. It's a full social media package, not just scheduled posts.",
+  },
+  {
+    question:
+      "What is an AI clone and how does it represent my business?",
+    answer:
+      "An AI clone is a digital version of your business trained to look and sound exactly like you. It speaks in your voice, reflects your brand personality, and communicates with your audience across Facebook, Instagram, and LinkedIn as if you were personally responding. Your followers get a consistent, authentic presence that builds trust—without you spending hours a day on your phone.",
+  },
+  {
+    question:
+      "Do you offer a guarantee on your social media management?",
+    answer:
+      "Yes. We stand behind our social media management with a clear guarantee: First, we show you the entire process before you even start, so you know exactly how everything works. Second, we generate free content for you, so you can actually see it before you ever agree to let us manage your social media presence. Third, we deliver on results. You see real, tangible work before you commit a penny.",
+  },
+  {
+    question:
+      "What does your lead generation service involve?",
+    answer:
+      "Our lead generation service runs Meta ads across Facebook and Instagram to generate real, qualified leads for your business. We handle the targeting, the ad creative, and the campaign structure so your budget goes toward people who are genuinely ready to buy. From writing the ad copy and designing the creative to launching the campaign and optimising it as the data comes in, we manage the entire process. You simply receive the leads and focus on closing them.",
+  },
+  {
+    question:
+      "How is lead generation different from your other services?",
+    answer:
+      "Services like Missed Call Text Back and AI Voice Agent help you capture and convert the leads you're already getting. Lead generation actively creates new leads by putting your business in front of fresh audiences through paid Meta ads. Many of our clients combine the two—running ads to generate new enquiries while our automation captures and follows up with every one of them.",
+  },
 ];
 
 export function FAQ() {

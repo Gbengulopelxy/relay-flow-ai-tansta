@@ -25,6 +25,11 @@ export function Navbar() {
       path: "/services/conversational-chat-bot",
     },
     { name: "Lead Reactivation", path: "/services/lead-reactivation" },
+    {
+      name: "Social Media Management",
+      path: "/services/social-media-management",
+    },
+    { name: "Lead Generation", path: "/services/lead-generation" },
     { name: "Industries We Serve", path: "/services/industries-we-serve" },
   ];
 
