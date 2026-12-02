@@ -43,7 +43,7 @@ export function Navbar() {
             width={220}
             height={175}
             fetchPriority="high"
-            className="h-20 md:h-28 w-auto"
+            className="h-28 md:h-32 w-auto"
           />
         </Link>
 
