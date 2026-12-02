@@ -1,4 +1,5 @@
 import { Link } from "@/lib/router-compat";
+import { BUSINESS } from "@/lib/seo";
 
 // Plain, always-rendered links so Google and AI crawlers can discover every
 // service and article (the navbar's services dropdown isn't in the SSR HTML).
@@ -82,6 +83,63 @@ export function Footer() {
             </div>
           ))}
         </nav>
+
+        <address className="not-italic text-gray-400 text-center mb-4 space-x-2">
+          <span className="text-white font-medium">Relay Flow AI</span>
+          <span aria-hidden="true">·</span>
+          <a href={`tel:${BUSINESS.phone}`} className="hover:text-primary">
+            {BUSINESS.phoneDisplay}
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href={`mailto:${BUSINESS.email}`} className="hover:text-primary">
+            {BUSINESS.email}
+          </a>
+          <span aria-hidden="true">·</span>
+          <span>Open 24/7</span>
+        </address>
+
+        <ul className="flex justify-center gap-5 mb-6 text-gray-400 text-sm">
+          <li>
+            <a
+              href="https://www.facebook.com/profile.php?id=61570957714346"
+              target="_blank"
+              rel="me noopener"
+              className="hover:text-primary"
+            >
+              Facebook
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/relay_flow_ai/"
+              target="_blank"
+              rel="me noopener"
+              className="hover:text-primary"
+            >
+              Instagram
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/gbenga-aduroja-4ba019149"
+              target="_blank"
+              rel="me noopener"
+              className="hover:text-primary"
+            >
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a
+              href={BUSINESS.googleBusinessProfile}
+              target="_blank"
+              rel="me noopener"
+              className="hover:text-primary"
+            >
+              Google
+            </a>
+          </li>
+        </ul>
 
         <p className="text-gray-500 text-center text-sm">
           © {new Date().getFullYear()} Relay Flow AI. All rights reserved.

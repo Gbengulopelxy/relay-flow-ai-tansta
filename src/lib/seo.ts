@@ -175,16 +175,92 @@ export const PAGES: Record<string, PageSeo> = {
   },
 };
 
+/**
+ * Business contact details (NAP). Shown in the footer and marked up in
+ * schema so search engines and AI assistants can read them.
+ * The office is home-based, so no street address is published (matches
+ * Google's guidance for service-area businesses); only the country is.
+ */
+export const BUSINESS = {
+  phone: "+447700179444",
+  phoneDisplay: "+44 7700 179444",
+  email: "gbenga@relayflowai.net",
+  googleBusinessProfile: "https://share.google/rHW9EAcTYWaqQBolV",
+  sameAs: [
+    "https://www.facebook.com/profile.php?id=61570957714346",
+    "https://www.instagram.com/relay_flow_ai/",
+    "https://www.linkedin.com/in/gbenga-aduroja-4ba019149",
+    "https://share.google/rHW9EAcTYWaqQBolV",
+  ],
+};
+
 const organization = {
-  "@type": "Organization",
+  "@type": "ProfessionalService",
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
   alternateName: "RelayFlow AI",
   url: SITE_URL,
   logo: LOGO_URL,
+  image: DEFAULT_OG_IMAGE,
   description:
-    "AI automation for small businesses: AI voice agents, missed call text back, smart websites, review automation, chatbots and lead reactivation.",
-  areaServed: ["GB", "US"],
+    "AI automation agency for small and local service businesses: AI voice agents, missed call text back, smart websites, review automation, chatbots, lead reactivation, social media management and lead generation.",
+  telephone: BUSINESS.phone,
+  email: BUSINESS.email,
+  sameAs: BUSINESS.sameAs,
+  hasMap: BUSINESS.googleBusinessProfile,
+  address: { "@type": "PostalAddress", addressCountry: "GB" },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+    ],
+    opens: "00:00",
+    closes: "23:59",
+  },
+  areaServed: [
+    { "@type": "Country", name: "United Kingdom" },
+    { "@type": "Country", name: "United States" },
+    { "@type": "Country", name: "Canada" },
+    { "@type": "Country", name: "Australia" },
+  ],
+  knowsAbout: [
+    "AI receptionist",
+    "AI voice agents",
+    "Missed call text back",
+    "Business process automation",
+    "Local SEO",
+    "Google review management",
+    "Lead reactivation",
+    "Meta ads lead generation",
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "sales",
+    telephone: BUSINESS.phone,
+    email: BUSINESS.email,
+    availableLanguage: "English",
+    hoursAvailable: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
+      opens: "00:00",
+      closes: "23:59",
+    },
+    areaServed: ["GB", "US", "CA", "AU"],
+  },
 };
 
 function breadcrumbs(path: string, page: PageSeo) {
@@ -232,7 +308,7 @@ function schemaFor(path: string, page: PageSeo, url: string, image: string) {
       description: page.description,
       url,
       provider: organization,
-      areaServed: ["GB", "US"],
+      areaServed: organization.areaServed,
     });
   }
 
