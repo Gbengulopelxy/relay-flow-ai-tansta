@@ -6,21 +6,20 @@ const HERO_VIDEO =
   "https://assets.cdn.filesafe.space/J1sPpI3JkavKf2BQnWg0/media/69ea42a0dddb92342c166960.mp4";
 
 /**
- * The 1.6 MB background video is only loaded on larger screens, after the
- * page has loaded, and never for reduced-motion or data-saver users. On
- * phones it was the main cause of a slow Largest Contentful Paint.
+ * The 1.6 MB background video loads after the page has finished, and never for
+ * reduced-motion or data-saver users. Mobile is included so the hero shows the
+ * same motion across all devices.
  */
 function useDeferredHeroVideo() {
   const [showVideo, setShowVideo] = useState(false);
   useEffect(() => {
-    const wide = window.matchMedia("(min-width: 768px)").matches;
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
     const saveData = (
       navigator as Navigator & { connection?: { saveData?: boolean } }
     ).connection?.saveData;
-    if (!wide || reducedMotion || saveData) return;
+    if (reducedMotion || saveData) return;
 
     const start = () => setShowVideo(true);
     if (document.readyState === "complete") {
