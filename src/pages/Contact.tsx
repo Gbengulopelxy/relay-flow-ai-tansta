@@ -111,11 +111,20 @@ const Contact = () => {
               <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl mb-4">
                 Get in Touch
               </h1>
-              <p className="text-muted-foreground text-lg mb-8 max-w-[500px]">
+              <p className="text-muted-foreground text-lg mb-6 max-w-[500px]">
                 Ready to drive real business growth? Contact us today to learn
                 how Relay Flow AI can help you increase revenue and scale
                 effortlessly.
               </p>
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 mb-8 max-w-[500px]">
+                <span className="relative flex h-2.5 w-2.5">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75"></span>
+                  <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-primary"></span>
+                </span>
+                <p className="text-sm font-medium text-foreground">
+                  Open 24 hours for inquiries and consultation
+                </p>
+              </div>
 
               <div className="space-y-6 w-full max-w-sm">
                 <div className="flex items-center justify-center lg:justify-start gap-4">
@@ -183,7 +192,11 @@ const Contact = () => {
             <div className="relative group">
               <div className="absolute -inset-1 rounded-2xl bg-gradient-to-b from-primary/20 to-transparent blur-lg opacity-50 transition duration-500"></div>
               <div className="relative rounded-2xl border border-border/50 bg-card/50 backdrop-blur-xl shadow-2xl p-8">
-                <h2 className="text-2xl font-bold mb-6">Contact us today</h2>
+                <h2 className="text-2xl font-bold mb-2">Contact us today</h2>
+                <p className="text-sm text-muted-foreground mb-6">
+                  We respond to every inquiry, day or night. Send your details
+                  and we'll be in touch shortly.
+                </p>
                 {isSubmitted ? (
                   <div className="flex flex-col items-center justify-center py-8 text-center space-y-4 animate-in fade-in zoom-in duration-500">
                     <div className="h-16 w-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mb-2">
