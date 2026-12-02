@@ -124,9 +124,12 @@ const Contact = () => {
                   </div>
                   <div className="text-left">
                     <h3 className="font-semibold">Email</h3>
-                    <p className="text-muted-foreground">
+                    <a
+                      href="mailto:gbenga@relayflowai.net"
+                      className="text-muted-foreground hover:text-primary"
+                    >
                       gbenga@relayflowai.net
-                    </p>
+                    </a>
                   </div>
                 </div>
 
@@ -136,14 +139,20 @@ const Contact = () => {
                   </div>
                   <div className="text-left">
                     <h3 className="font-semibold">Phone</h3>
-                    <p className="text-muted-foreground">+447700179444</p>
+                    <a
+                      href="tel:+447700179444"
+                      className="text-muted-foreground hover:text-primary"
+                    >
+                      +44 7700 179444
+                    </a>
                   </div>
                 </div>
 
                 <div className="flex items-center justify-center lg:justify-start gap-4 pt-4">
                   <a
                     href="https://www.facebook.com/share/1GFcTEQNcJ/?mibextid=wwXIfr"
-                    target="_self"
+                    target="_blank"
+                    rel="me noopener"
                     className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary/20 transition-colors"
                   >
                     <Facebook className="h-6 w-6" />
@@ -151,7 +160,8 @@ const Contact = () => {
                   </a>
                   <a
                     href="https://www.linkedin.com/in/gbenga-aduroja-4ba019149?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
-                    target="_self"
+                    target="_blank"
+                    rel="me noopener"
                     className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary/20 transition-colors"
                   >
                     <Linkedin className="h-6 w-6" />

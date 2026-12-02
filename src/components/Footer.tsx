@@ -1,4 +1,5 @@
 import { Link } from "@/lib/router-compat";
+import { BUSINESS } from "@/lib/seo";
 
 // Plain, always-rendered links so Google and AI crawlers can discover every
 // service and article (the navbar's services dropdown isn't in the SSR HTML).
@@ -82,6 +83,18 @@ export function Footer() {
             </div>
           ))}
         </nav>
+
+        <address className="not-italic text-gray-400 text-center mb-4 space-x-2">
+          <span className="text-white font-medium">Relay Flow AI</span>
+          <span aria-hidden="true">·</span>
+          <a href={`tel:${BUSINESS.phone}`} className="hover:text-primary">
+            {BUSINESS.phoneDisplay}
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href={`mailto:${BUSINESS.email}`} className="hover:text-primary">
+            {BUSINESS.email}
+          </a>
+        </address>
 
         <p className="text-gray-500 text-center text-sm">
           © {new Date().getFullYear()} Relay Flow AI. All rights reserved.
