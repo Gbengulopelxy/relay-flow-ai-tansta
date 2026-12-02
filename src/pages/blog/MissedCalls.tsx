@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -15,12 +14,6 @@ import {
 const MissedCalls = () => {
   return (
     <div className="min-h-screen bg-background pt-24">
-      <SEO
-        title="The Hidden Cost of Missed Calls: How Small Businesses Are Losing Millions"
-        description="Discover how small-to-medium businesses in the UK and US are losing hundreds of thousands annually to missed calls, and how RelayFlow AI provides the ultimate revenue-protection solution."
-        canonicalUrl="https://relayflowai.net/blog/missed-calls"
-        ogImage="https://vibe.filesafe.space/1775934324256015086/assets/c64bea19-cc18-4222-a8e8-4f42ba4f2322.png"
-      />
       <Navbar />
 
       {/* Blog Header */}

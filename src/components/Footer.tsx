@@ -1,30 +1,90 @@
 import { Link } from "@/lib/router-compat";
 
+// Plain, always-rendered links so Google and AI crawlers can discover every
+// service and article (the navbar's services dropdown isn't in the SSR HTML).
+const columns = [
+  {
+    heading: "Services",
+    links: [
+      { name: "AI Voice Agent", to: "/services/ai-voice-agent" },
+      { name: "Missed Call Text Back", to: "/services/missed-call-text-back" },
+      { name: "Smart Website", to: "/services/smart-website" },
+      {
+        name: "Conversational Chat Bot",
+        to: "/services/conversational-chat-bot",
+      },
+      { name: "Reputation Management", to: "/services/reputation-management" },
+      { name: "Lead Reactivation", to: "/services/lead-reactivation" },
+      { name: "Lead Generation", to: "/services/lead-generation" },
+      {
+        name: "Social Media Management",
+        to: "/services/social-media-management",
+      },
+      { name: "Industries We Serve", to: "/services/industries-we-serve" },
+    ],
+  },
+  {
+    heading: "Resources",
+    links: [
+      { name: "Blog", to: "/blog" },
+      { name: "The Hidden Cost of Missed Calls", to: "/blog/missed-calls" },
+      { name: "Why You Need a Smart Website", to: "/blog/smart-websites" },
+      { name: "Why Local SEO Matters", to: "/blog/local-seo" },
+      { name: "Memory vs Systems", to: "/blog/memory-vs-systems" },
+      {
+        name: "What Does a Web Designer Do?",
+        to: "/blog/what-does-a-web-designer-do",
+      },
+    ],
+  },
+  {
+    heading: "Company",
+    links: [
+      { name: "Home", to: "/" },
+      { name: "All Services", to: "/services" },
+      { name: "Revenue Calculator", to: "/revenue-calculator" },
+      { name: "FAQ", to: "/faq" },
+      { name: "Contact Us", to: "/contact" },
+      { name: "Privacy Policy", to: "/privacy-policy" },
+    ],
+  },
+];
+
 export function Footer() {
   return (
-    <footer className="bg-[#1a1a1a] py-12 border-t border-white/10 text-center">
+    <footer className="bg-[#1a1a1a] py-12 border-t border-white/10">
       <div className="container mx-auto px-4">
         <img
           src="https://vibe.filesafe.space/1775934324256015086/attachments/81a92daf-b0fa-4819-a432-06d32819f3bc.png"
-          alt="Relay Flow AI Logo"
-          className="h-24 md:h-32 w-auto mx-auto mb-8 object-contain rounded-lg shadow-lg"
+          alt="Relay Flow AI logo"
+          className="h-24 md:h-32 w-auto mx-auto mb-10 object-contain rounded-lg shadow-lg"
         />
 
-        <p className="text-gray-400">
-          © {new Date().getFullYear()} Relay Flow AI. All rights reserved.{" "}
-          <Link
-            to="/contact"
-            className="text-primary hover:underline font-medium"
-          >
-            Contact Us
-          </Link>{" "}
-          |{" "}
-          <Link
-            to="/privacy-policy"
-            className="text-primary hover:underline font-medium"
-          >
-            Privacy Policy
-          </Link>
+        <nav
+          aria-label="Footer"
+          className="grid gap-8 sm:grid-cols-3 max-w-4xl mx-auto mb-10 text-center sm:text-left"
+        >
+          {columns.map((col) => (
+            <div key={col.heading}>
+              <p className="text-white font-semibold mb-3">{col.heading}</p>
+              <ul className="space-y-2">
+                {col.links.map((link) => (
+                  <li key={link.to}>
+                    <Link
+                      to={link.to}
+                      className="text-gray-400 hover:text-primary transition-colors"
+                    >
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </nav>
+
+        <p className="text-gray-500 text-center text-sm">
+          © {new Date().getFullYear()} Relay Flow AI. All rights reserved.
         </p>
       </div>
     </footer>

@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -9,11 +8,6 @@ import { CheckCircle2 } from "lucide-react";
 const AIVoiceAgent = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="AI Voice Agent"
-        description="Our intelligent AI Voice Agent answers calls, captures leads, and books appointments for you 24/7."
-        canonicalUrl="https://relayflowai.net/services/ai-voice-agent"
-      />
       <Navbar />
 
       {/* Hero Section */}

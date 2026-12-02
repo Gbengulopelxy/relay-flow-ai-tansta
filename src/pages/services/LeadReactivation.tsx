@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -9,11 +8,6 @@ import { CheckCircle2 } from "lucide-react";
 const LeadReactivation = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="Lead Reactivation"
-        description="Re-engage your past customers and cold leads with automated, personalized campaigns that bring them back to your business."
-        canonicalUrl="https://relayflowai.net/services/lead-reactivation"
-      />
       <Navbar />
 
       {/* Hero Section */}

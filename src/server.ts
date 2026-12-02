@@ -48,8 +48,43 @@ async function normalizeCatastrophicSsrResponse(
   });
 }
 
+/**
+ * One URL per page: 301 www → apex, strip trailing slashes, and lowercase
+ * page paths. Without this Google sees duplicates like www.relayflowai.net/faq,
+ * /services/ and /Contact and reports "Duplicate without user-selected
+ * canonical" / "Page with redirect" (307s are treated as temporary).
+ */
+function canonicalRedirect(request: Request): Response | null {
+  const url = new URL(request.url);
+  let changed = false;
+
+  if (url.hostname.startsWith("www.")) {
+    url.hostname = url.hostname.slice(4);
+    changed = true;
+  }
+
+  const isFile = /\.[a-z0-9]+$/i.test(url.pathname);
+  if (!isFile && !url.pathname.startsWith("/_")) {
+    if (url.pathname.length > 1 && url.pathname.endsWith("/")) {
+      url.pathname = url.pathname.replace(/\/+$/, "") || "/";
+      changed = true;
+    }
+    if (url.pathname !== url.pathname.toLowerCase()) {
+      url.pathname = url.pathname.toLowerCase();
+      changed = true;
+    }
+  }
+
+  if (!changed || (request.method !== "GET" && request.method !== "HEAD")) {
+    return null;
+  }
+  return Response.redirect(url.toString(), 301);
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    const redirect = canonicalRedirect(request);
+    if (redirect) return redirect;
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);

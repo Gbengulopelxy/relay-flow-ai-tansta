@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -9,11 +8,6 @@ import { CheckCircle2 } from "lucide-react";
 const SmartWebsite = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="Smart Websites"
-        description="SEO-optimized websites with built-in automation to capture leads and book appointments automatically."
-        canonicalUrl="https://relayflowai.net/services/smart-website"
-      />
       <Navbar />
 
       {/* Hero Section */}

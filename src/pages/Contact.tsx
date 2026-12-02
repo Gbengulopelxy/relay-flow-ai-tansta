@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -102,11 +101,6 @@ const Contact = () => {
 
   return (
     <div className="min-h-screen bg-background pt-24">
-      <SEO
-        title="Contact Us"
-        description="Ready to drive real business growth? Contact us today to learn how Relay Flow AI can help you increase revenue and scale effortlessly."
-        canonicalUrl="https://relayflowai.net/contact"
-      />
       <Navbar />
       <Reviews />
 

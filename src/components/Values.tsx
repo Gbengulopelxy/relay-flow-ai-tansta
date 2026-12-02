@@ -86,7 +86,7 @@ export function Values() {
                   size="lg"
                   className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg font-medium"
                 >
-                  <Link to="/Contact">Book Free consultation</Link>
+                  <Link to="/contact">Book Free consultation</Link>
                 </Button>
               </div>
             </div>

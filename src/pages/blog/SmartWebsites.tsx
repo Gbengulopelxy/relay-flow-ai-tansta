@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -15,12 +14,6 @@ import {
 const SmartWebsites = () => {
   return (
     <div className="min-h-screen bg-background pt-24">
-      <SEO
-        title="The Death of the Brochure Website: Why You Need a Smart Website"
-        description="Traditional websites are dead. Learn why your business needs a Smart Website powered by AI to rank high on Google, capture leads effortlessly, and automate your backend."
-        canonicalUrl="https://relayflowai.net/blog/smart-websites"
-        ogImage="https://vibe.filesafe.space/1775934324256015086/assets/a263999f-2648-4e9f-9520-458edb26a740.png"
-      />
       <Navbar />
 
       {/* Blog Header */}

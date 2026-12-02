@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -8,11 +7,6 @@ import { Link } from "@/lib/router-compat";
 const WhatDoesAWebDesignerDo = () => {
   return (
     <div className="min-h-screen bg-background pt-24">
-      <SEO
-        title="What Exactly Does a Web Designer Do? | RelayFlow AI"
-        description="Discover what a web designer actually does beyond making things look pretty, and why your business needs a professional to turn your website into a revenue engine."
-        canonicalUrl="https://relayflowai.net/blog/what-does-a-web-designer-do"
-      />
       <Navbar />
 
       <main className="container px-4 md:px-6 max-w-4xl mx-auto py-12 md:py-20">

@@ -18,35 +18,13 @@ import appCss from "../styles.css?url";
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   {
     head: () => ({
+      // Page-specific title, description, canonical, OG tags and JSON-LD
+      // come from each route's head() via pageHead() in src/lib/seo.ts.
       meta: [
         { charSet: "UTF-8" },
         { name: "viewport", content: "width=device-width, initial-scale=1.0" },
         { name: "author", content: "Relay Flow AI" },
-        { title: "Growth Engine" },
-        {
-          name: "description",
-          content: "Growth Engine for Small-Scale Business",
-        },
-        { property: "og:title", content: "Growth Engine " },
-        {
-          property: "og:description",
-          content: "Growth Engine for Small-Scale Business",
-        },
-        {
-          property: "og:image",
-          content:
-            "https://vibe.filesafe.space/meta/1775934324256015086/og_image.png",
-        },
-        { name: "twitter:title", content: "Growth Engine " },
-        {
-          name: "twitter:description",
-          content: "Growth Engine for Small-Scale Business",
-        },
-        {
-          name: "twitter:image",
-          content:
-            "https://vibe.filesafe.space/meta/1775934324256015086/og_image.png",
-        },
+        { name: "theme-color", content: "#1a1a1a" },
       ],
       links: [
         { rel: "stylesheet", href: appCss },

@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -9,11 +8,6 @@ import { CheckCircle2 } from "lucide-react";
 const MissedCallTextBack = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="Missed Call Text Back"
-        description="When you can't pick up, our AI instantly texts your customer back. Keep them engaged, capture the lead, and increase your revenue."
-        canonicalUrl="https://relayflowai.net/services/missed-call-text-back"
-      />
       <Navbar />
 
       {/* Hero Section */}

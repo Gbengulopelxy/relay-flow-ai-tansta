@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -6,11 +5,6 @@ import { Reviews } from "@/components/Reviews";
 const PrivacyPolicy = () => {
   return (
     <div className="min-h-screen bg-background flex flex-col">
-      <SEO
-        title="Privacy Policy"
-        description="Privacy Policy for Relay Flow AI."
-        canonicalUrl="https://relayflowai.net/privacy-policy"
-      />
       <Navbar />
       <Reviews />
 

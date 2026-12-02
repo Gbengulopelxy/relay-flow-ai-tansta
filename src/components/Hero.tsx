@@ -35,7 +35,7 @@ export function Hero() {
             size="lg"
             className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg font-semibold shadow-lg shadow-primary/25 transition-transform hover:scale-105"
           >
-            <Link to="/Contact">Book a free Consultation</Link>
+            <Link to="/contact">Book a free Consultation</Link>
           </Button>
         </div>
       </div>

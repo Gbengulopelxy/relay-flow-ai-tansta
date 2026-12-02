@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -8,11 +7,6 @@ import { ArrowRight } from "lucide-react";
 const Blog = () => {
   return (
     <div className="min-h-screen bg-background pt-24">
-      <SEO
-        title="Blog & Insights | RelayFlow AI"
-        description="Latest insights, guides, and strategies on business automation, AI voice agents, and revenue protection."
-        canonicalUrl="https://relayflowai.net/blog"
-      />
       <Navbar />
       <Reviews />
 
