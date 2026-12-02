@@ -109,9 +109,9 @@ export const PAGES: Record<string, PageSeo> = {
     breadcrumb: "FAQ",
   },
   "/contact": {
-    title: "Contact Us: Book a Free Consultation",
+    title: "Contact Us: 24/7 Inquiries & Free Consultation",
     description:
-      "Ready to stop missing leads? Contact Relay Flow AI to book a free consultation and see how AI automation can grow your revenue.",
+      "Relay Flow AI is open 24 hours for inquiries and consultation. Contact us anytime to book a free consultation and see how AI automation can grow your revenue.",
     breadcrumb: "Contact",
   },
   "/revenue-calculator": {

@@ -18,12 +18,14 @@ const SERVICES = [
 
 interface EnquiryFormProps {
   heading?: string;
+  intro?: string;
   submitLabel?: string;
 }
 
 /** Contact / consultation request form, shared by the home and contact pages. */
 export function EnquiryForm({
   heading = "Contact us today",
+  intro,
   submitLabel = "Send Message",
 }: EnquiryFormProps) {
   const { toast } = useToast();
@@ -107,7 +109,10 @@ export function EnquiryForm({
 
   return (
     <>
-      <h2 className="text-2xl font-bold mb-6">{heading}</h2>
+      <h2 className={`text-2xl font-bold ${intro ? "mb-2" : "mb-6"}`}>
+        {heading}
+      </h2>
+      {intro && <p className="text-sm text-muted-foreground mb-6">{intro}</p>}
       {isSubmitted ? (
         <div className="flex flex-col items-center justify-center py-8 text-center space-y-4 animate-in fade-in zoom-in duration-500">
           <div className="h-16 w-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mb-2">
