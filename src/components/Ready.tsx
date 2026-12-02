@@ -8,6 +8,8 @@ export function Ready() {
         <div className="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
           <div className="flex-1 w-full">
             <img
+              loading="lazy"
+              decoding="async"
               src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/qNPUk8OxQPReakBDHfcl/media/6857c6a7fcdab60c60e9968e.png"
               alt="Ready to Get Started"
               className="rounded-3xl shadow-2xl w-full object-cover"

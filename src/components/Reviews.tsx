@@ -37,6 +37,7 @@ export const Reviews = () => {
             scrolling="no"
             style={{ minWidth: "100%", width: "100%", minHeight: "500px" }}
             title="Customer Reviews"
+            loading="lazy"
           />
         </div>
       </div>

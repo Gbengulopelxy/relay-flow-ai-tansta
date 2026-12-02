@@ -126,6 +126,12 @@ export const PAGES: Record<string, PageSeo> = {
       "How Relay Flow AI collects, uses and protects your personal information.",
     breadcrumb: "Privacy Policy",
   },
+  "/terms": {
+    title: "Terms of Service",
+    description:
+      "The terms that apply when you use the Relay Flow AI website and services.",
+    breadcrumb: "Terms of Service",
+  },
   "/blog": {
     title: "Blog: Business Automation & Local Growth Insights",
     description:
@@ -239,6 +245,30 @@ const organization = {
     "Lead reactivation",
     "Meta ads lead generation",
   ],
+  // From the live reviews widget (reputationhub.site): 11 reviews, all
+  // 5 stars, as of 2026-12-02. Update when the review count changes.
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: 5,
+    bestRating: 5,
+    worstRating: 1,
+    reviewCount: 11,
+  },
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "AI automation services",
+    itemListElement: Object.entries(PAGES)
+      .filter(([, page]) => page.type === "service")
+      .map(([path, page]) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: page.name,
+          description: page.description,
+          url: `${SITE_URL}${path}`,
+        },
+      })),
+  },
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "sales",
@@ -297,7 +327,7 @@ function schemaFor(path: string, page: PageSeo, url: string, image: string) {
       publisher: { "@id": `${SITE_URL}/#organization` },
     });
   } else {
-    graph.push(breadcrumbs(path, page));
+    graph.push(organization, breadcrumbs(path, page));
   }
 
   if (page.type === "service") {
@@ -307,7 +337,7 @@ function schemaFor(path: string, page: PageSeo, url: string, image: string) {
       serviceType: page.name,
       description: page.description,
       url,
-      provider: organization,
+      provider: { "@id": `${SITE_URL}/#organization` },
       areaServed: organization.areaServed,
     });
   }
@@ -321,7 +351,7 @@ function schemaFor(path: string, page: PageSeo, url: string, image: string) {
       url,
       mainEntityOfPage: url,
       author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
-      publisher: organization,
+      publisher: { "@id": `${SITE_URL}/#organization` },
     });
   }
 

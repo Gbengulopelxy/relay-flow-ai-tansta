@@ -9,6 +9,7 @@ import { Guarantee } from "@/components/Guarantee";
 import { Ready } from "@/components/Ready";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
+import { BookConsultation } from "@/components/BookConsultation";
 
 const Index = () => {
   return (
@@ -23,6 +24,7 @@ const Index = () => {
       <Values />
       <Guarantee />
       <Ready />
+      <BookConsultation />
       <Footer />
     </div>
   );

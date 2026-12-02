@@ -12,6 +12,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { CookieConsent } from "@/components/CookieConsent";
+import { ChatWidget } from "@/components/ChatWidget";
 import { reportVibeError } from "@/lib/vibe-error-reporting";
 import appCss from "../styles.css?url";
 
@@ -29,38 +31,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       links: [
         { rel: "stylesheet", href: appCss },
         { rel: "preconnect", href: "https://www.googletagmanager.com" },
-        { rel: "preconnect", href: "https://fonts.googleapis.com" },
-        {
-          rel: "preconnect",
-          href: "https://fonts.gstatic.com",
-          crossOrigin: "anonymous",
-        },
-        { rel: "preconnect", href: "https://widgets.leadconnectorhq.com" },
         {
           rel: "icon",
           type: "image/png",
           href: "https://vibe.filesafe.space/meta/1775934324256015086/favicon.png",
         },
-        {
-          rel: "stylesheet",
-          href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
-        },
       ],
       scripts: [
         {
+          // Google Consent Mode v2: analytics/ads storage stays denied until
+          // the visitor accepts in the cookie banner (UK GDPR / PECR).
+          children: `window.dataLayer = window.dataLayer || []; function gtag(){window.dataLayer.push(arguments);} var c = null; try { c = localStorage.getItem("rf_cookie_consent"); } catch (e) {} var g = c === "granted" ? "granted" : "denied"; gtag("consent", "default", { ad_storage: g, ad_user_data: g, ad_personalization: g, analytics_storage: g, wait_for_update: 500 }); gtag("set", "ads_data_redaction", true); gtag("js", new Date()); gtag("config", "G-BZ8FDW844H");`,
+        },
+        {
           src: "https://www.googletagmanager.com/gtag/js?id=G-BZ8FDW844H",
           async: true,
-        },
-        {
-          children:
-            'window.dataLayer = window.dataLayer || []; function gtag(){window.dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-BZ8FDW844H");',
-        },
-        {
-          src: "https://widgets.leadconnectorhq.com/loader.js",
-          defer: true,
-          "data-resources-url":
-            "https://widgets.leadconnectorhq.com/chat-widget/loader.js",
-          "data-widget-id": "69e4851d051861deb33f9203",
         },
       ],
     }),
@@ -95,6 +80,8 @@ function RootComponent() {
         <Sonner />
         <ScrollToTop />
         <Outlet />
+        <CookieConsent />
+        <ChatWidget />
       </TooltipProvider>
     </QueryClientProvider>
   );
