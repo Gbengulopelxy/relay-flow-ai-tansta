@@ -45,12 +45,12 @@ export function Hero() {
             playsInline
             preload="none"
             aria-hidden="true"
-            className="object-cover w-full h-full opacity-80 animate-in fade-in duration-1000"
+            className="object-cover w-full h-full opacity-100 animate-in fade-in duration-1000"
           >
             <source src={HERO_VIDEO} type="video/mp4" />
           </video>
         )}
-        <div className="absolute inset-0 bg-black/50" />
+        <div className="absolute inset-0 bg-black/20" />
       </div>
 
       <div className="container relative z-10 mx-auto px-4 text-center max-w-4xl -mt-8 md:-mt-16">
