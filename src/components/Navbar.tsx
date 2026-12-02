@@ -101,8 +101,13 @@ export function Navbar() {
         <div className="md:hidden z-10 relative">
           <Sheet>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
+              <Button
+                variant="ghost"
+                size="icon"
+                aria-label="Open navigation menu"
+                className="h-12 w-12 rounded-lg text-foreground hover:bg-muted/60 active:scale-95 transition-transform"
+              >
+                <Menu className="h-8 w-8" strokeWidth={2.25} />
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="overflow-y-auto">
