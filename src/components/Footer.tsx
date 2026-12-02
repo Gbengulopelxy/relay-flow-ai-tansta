@@ -1,5 +1,6 @@
 import { Link } from "@/lib/router-compat";
 import { BUSINESS } from "@/lib/seo";
+import { openCookieSettings } from "@/components/CookieConsent";
 
 // Plain, always-rendered links so Google and AI crawlers can discover every
 // service and article (the navbar's services dropdown isn't in the SSR HTML).
@@ -47,6 +48,7 @@ const columns = [
       { name: "FAQ", to: "/faq" },
       { name: "Contact Us", to: "/contact" },
       { name: "Privacy Policy", to: "/privacy-policy" },
+      { name: "Terms of Service", to: "/terms" },
     ],
   },
 ];
@@ -56,6 +58,8 @@ export function Footer() {
     <footer className="bg-[#1a1a1a] py-12 border-t border-white/10">
       <div className="container mx-auto px-4">
         <img
+          loading="lazy"
+          decoding="async"
           src="https://vibe.filesafe.space/1775934324256015086/attachments/81a92daf-b0fa-4819-a432-06d32819f3bc.png"
           alt="Relay Flow AI logo"
           className="h-24 md:h-32 w-auto mx-auto mb-10 object-contain rounded-lg shadow-lg"
@@ -142,7 +146,14 @@ export function Footer() {
         </ul>
 
         <p className="text-gray-500 text-center text-sm">
-          © {new Date().getFullYear()} Relay Flow AI. All rights reserved.
+          © {new Date().getFullYear()} Relay Flow AI. All rights reserved.{" "}
+          <button
+            type="button"
+            onClick={openCookieSettings}
+            className="underline hover:text-primary"
+          >
+            Cookie settings
+          </button>
         </p>
       </div>
     </footer>

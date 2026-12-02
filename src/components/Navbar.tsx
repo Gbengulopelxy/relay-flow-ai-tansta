@@ -38,8 +38,11 @@ export function Navbar() {
       <nav className="py-4 px-4 md:px-8 max-w-7xl mx-auto flex items-center justify-between relative">
         <Link to="/" className="z-10 relative">
           <img
-            src="https://assets.cdn.filesafe.space/lHSZcjx2K2lmZM8W6ft9/media/69cda79a1e81b8a20cc0b085.png"
+            src="https://images.leadconnectorhq.com/image/f_webp/q_85/r_200/u_https://assets.cdn.filesafe.space/lHSZcjx2K2lmZM8W6ft9/media/69cda79a1e81b8a20cc0b085.png"
             alt="Relay Flow AI logo"
+            width={126}
+            height={100}
+            fetchPriority="high"
             className="h-10 md:h-12 w-auto"
           />
         </Link>

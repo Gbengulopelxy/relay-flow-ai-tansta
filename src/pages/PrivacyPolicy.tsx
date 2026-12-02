@@ -123,7 +123,12 @@ const PrivacyPolicy = () => {
               <li>Support marketing efforts</li>
             </ul>
             <p className="mt-2">
-              You can control cookie preferences through your browser settings.
+              Analytics and marketing cookies (such as Google Analytics) are
+              only set if you click &ldquo;Accept&rdquo; in our cookie banner.
+              If you reject them, or make no choice, only cookies that are
+              strictly necessary for the site to work are used. You can change
+              your choice at any time using the &ldquo;Cookie settings&rdquo;
+              link in the website footer, or through your browser settings.
             </p>
           </section>
 

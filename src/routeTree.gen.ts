@@ -16,6 +16,7 @@ import { Route as FaqRouteImport } from './routes/faq'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RevenueCalculatorRouteImport } from './routes/revenue-calculator'
 import { Route as ServicesRouteImport } from './routes/services'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogLocalSeoRouteImport } from './routes/blog/local-seo'
 import { Route as BlogMemoryVsSystemsRouteImport } from './routes/blog/memory-vs-systems'
@@ -66,6 +67,11 @@ const RevenueCalculatorRoute = RevenueCalculatorRouteImport.update({
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -164,6 +170,7 @@ export interface FileRoutesByFullPath {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/revenue-calculator': typeof RevenueCalculatorRoute
   '/services': typeof ServicesRouteWithChildren
+  '/terms': typeof TermsRoute
   '/blog/local-seo': typeof BlogLocalSeoRoute
   '/blog/memory-vs-systems': typeof BlogMemoryVsSystemsRoute
   '/blog/missed-calls': typeof BlogMissedCallsRoute
@@ -187,6 +194,7 @@ export interface FileRoutesByTo {
   '/faq': typeof FaqRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/revenue-calculator': typeof RevenueCalculatorRoute
+  '/terms': typeof TermsRoute
   '/blog/local-seo': typeof BlogLocalSeoRoute
   '/blog/memory-vs-systems': typeof BlogMemoryVsSystemsRoute
   '/blog/missed-calls': typeof BlogMissedCallsRoute
@@ -213,6 +221,7 @@ export interface FileRoutesById {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/revenue-calculator': typeof RevenueCalculatorRoute
   '/services': typeof ServicesRouteWithChildren
+  '/terms': typeof TermsRoute
   '/blog/local-seo': typeof BlogLocalSeoRoute
   '/blog/memory-vs-systems': typeof BlogMemoryVsSystemsRoute
   '/blog/missed-calls': typeof BlogMissedCallsRoute
@@ -240,6 +249,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/revenue-calculator'
     | '/services'
+    | '/terms'
     | '/blog/local-seo'
     | '/blog/memory-vs-systems'
     | '/blog/missed-calls'
@@ -263,6 +273,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/privacy-policy'
     | '/revenue-calculator'
+    | '/terms'
     | '/blog/local-seo'
     | '/blog/memory-vs-systems'
     | '/blog/missed-calls'
@@ -288,6 +299,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/revenue-calculator'
     | '/services'
+    | '/terms'
     | '/blog/local-seo'
     | '/blog/memory-vs-systems'
     | '/blog/missed-calls'
@@ -314,6 +326,7 @@ export interface RootRouteChildren {
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   RevenueCalculatorRoute: typeof RevenueCalculatorRoute
   ServicesRoute: typeof ServicesRouteWithChildren
+  TermsRoute: typeof TermsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -365,6 +378,13 @@ declare module '@tanstack/react-router' {
       path: '/services'
       fullPath: '/services'
       preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -540,6 +560,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   RevenueCalculatorRoute: RevenueCalculatorRoute,
   ServicesRoute: ServicesRouteWithChildren,
+  TermsRoute: TermsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
