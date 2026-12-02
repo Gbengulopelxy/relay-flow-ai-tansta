@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -9,11 +8,6 @@ import { CheckCircle2 } from "lucide-react";
 const LeadGeneration = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="Lead Generation"
-        description="Run Meta ads that generate real leads for your business. We handle Facebook and Instagram ad campaigns that turn clicks into booked jobs and paying customers."
-        canonicalUrl="https://relayflowai.net/services/lead-generation"
-      />
       <Navbar />
 
       {/* Hero Section */}

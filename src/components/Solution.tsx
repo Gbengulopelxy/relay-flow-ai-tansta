@@ -20,7 +20,7 @@ export function Solution() {
                 size="lg"
                 className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg font-medium"
               >
-                <Link to="/Contact">Book a free Demo Today</Link>
+                <Link to="/contact">Book a free Demo Today</Link>
               </Button>
             </div>
             <div className="flex-1 w-full h-full min-h-[300px] md:min-h-[400px] relative">

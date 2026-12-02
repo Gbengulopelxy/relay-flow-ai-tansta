@@ -47,7 +47,7 @@ export function Provide() {
               size="lg"
               className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg font-medium"
             >
-              <Link to="/Contact">Free Consultation</Link>
+              <Link to="/contact">Free Consultation</Link>
             </Button>
           </div>
         </div>
@@ -85,7 +85,7 @@ export function Provide() {
               size="lg"
               className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg font-medium"
             >
-              <Link to="/Contact">Free Consultation</Link>
+              <Link to="/contact">Free Consultation</Link>
             </Button>
           </div>
         </div>
@@ -117,7 +117,7 @@ export function Provide() {
               size="lg"
               className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg font-medium"
             >
-              <Link to="/Contact">Free Demo</Link>
+              <Link to="/contact">Free Demo</Link>
             </Button>
           </div>
         </div>

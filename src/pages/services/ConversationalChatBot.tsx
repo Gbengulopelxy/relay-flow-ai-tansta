@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -9,11 +8,6 @@ import { CheckCircle2 } from "lucide-react";
 const ConversationalChatBot = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="Conversational AI Chatbot"
-        description="Automate conversations across your website, Facebook, Instagram, and TikTok to instantly answer questions and book appointments."
-        canonicalUrl="https://relayflowai.net/services/conversational-chat-bot"
-      />
       <Navbar />
 
       {/* Hero Section */}

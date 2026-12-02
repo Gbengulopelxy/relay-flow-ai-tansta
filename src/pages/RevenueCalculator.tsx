@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -107,11 +106,6 @@ const RevenueCalculator = () => {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
-      <SEO
-        title="Business Revenue & ROI Calculator | RelayFlow AI"
-        description="Calculate how much revenue you are leaving on the table from missed calls and see the ROI of automation."
-        canonicalUrl="https://relayflowai.net/revenue-calculator"
-      />
       <Navbar />
       <Reviews />
 

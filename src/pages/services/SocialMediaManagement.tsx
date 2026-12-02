@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -9,11 +8,6 @@ import { CheckCircle2 } from "lucide-react";
 const SocialMediaManagement = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="Social Media Management"
-        description="AI-powered social media management for Instagram, Facebook, and TikTok. We create an AI clone of your business, design scroll-stopping carousel and static image posts, build a 30-day content calendar, and manage comments and DMs automatically."
-        canonicalUrl="https://relayflowai.net/services/social-media-management"
-      />
       <Navbar />
 
       {/* Hero Section */}

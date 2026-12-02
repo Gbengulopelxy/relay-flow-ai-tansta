@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -9,11 +8,6 @@ import { CheckCircle2 } from "lucide-react";
 const ReputationManagement = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="Reputation Management"
-        description="Automatically collect positive reviews from happy customers and build an online reputation that makes you the obvious choice."
-        canonicalUrl="https://relayflowai.net/services/reputation-management"
-      />
       <Navbar />
 
       {/* Hero Section */}

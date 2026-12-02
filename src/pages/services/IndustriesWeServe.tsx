@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -56,11 +55,6 @@ const industries = [
 const IndustriesWeServe = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO
-        title="Industries We Serve"
-        description="Tailored automation for local businesses, home services, clinics, salons, dealerships, and professional services."
-        canonicalUrl="https://relayflowai.net/services/industries-we-serve"
-      />
       <Navbar />
 
       {/* Hero Section */}

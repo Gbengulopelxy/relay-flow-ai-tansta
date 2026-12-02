@@ -39,7 +39,7 @@ export function Navbar() {
         <Link to="/" className="z-10 relative">
           <img
             src="https://assets.cdn.filesafe.space/lHSZcjx2K2lmZM8W6ft9/media/69cda79a1e81b8a20cc0b085.png"
-            alt="Nexus AI Auto Logo"
+            alt="Relay Flow AI logo"
             className="h-10 md:h-12 w-auto"
           />
         </Link>

@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -8,11 +7,6 @@ import { Link } from "@/lib/router-compat";
 const MemoryVsSystems = () => {
   return (
     <div className="min-h-screen bg-background pt-24">
-      <SEO
-        title="Depending on Memory is Not a Business Strategy | RelayFlow AI"
-        description="Why relying on your memory to run your business is a massive risk. Learn how automated systems protect your revenue while your memory loses it."
-        canonicalUrl="https://relayflowai.net/blog/memory-vs-systems"
-      />
       <Navbar />
 
       <main className="container px-4 md:px-6 max-w-4xl mx-auto py-12 md:py-20">

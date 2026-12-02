@@ -1,4 +1,3 @@
-import { SEO } from "@/components/SEO";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
@@ -8,12 +7,6 @@ import { MapPin, Search, TrendingUp, Store, Users } from "lucide-react";
 const LocalSEO = () => {
   return (
     <div className="min-h-screen bg-background pt-24">
-      <SEO
-        title="Why SEO Matters So Much for Local Businesses (And Why You're Bleeding Money Without It)"
-        description="Discover why local SEO is the ultimate growth engine for UK and US small businesses. Stop hiding on page two of Google and start dominating your local market."
-        canonicalUrl="https://relayflowai.net/blog/local-seo"
-        ogImage="https://vibe.filesafe.space/1775934324256015086/assets/bcc01e42-2bf9-41ea-9460-e41fdbb4f575.png"
-      />
       <Navbar />
 
       {/* Blog Header */}
