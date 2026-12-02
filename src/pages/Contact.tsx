@@ -1,7 +1,7 @@
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
-import { Mail, Phone, Facebook, Linkedin } from "lucide-react";
+import { Mail, Phone, Facebook, Linkedin, Instagram } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -150,7 +150,7 @@ const Contact = () => {
 
                 <div className="flex items-center justify-center lg:justify-start gap-4 pt-4">
                   <a
-                    href="https://www.facebook.com/share/1GFcTEQNcJ/?mibextid=wwXIfr"
+                    href="https://www.facebook.com/profile.php?id=61570957714346"
                     target="_blank"
                     rel="me noopener"
                     className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary/20 transition-colors"
@@ -166,6 +166,15 @@ const Contact = () => {
                   >
                     <Linkedin className="h-6 w-6" />
                     <span className="sr-only">LinkedIn</span>
+                  </a>
+                  <a
+                    href="https://www.instagram.com/relay_flow_ai/"
+                    target="_blank"
+                    rel="me noopener"
+                    className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary/20 transition-colors"
+                  >
+                    <Instagram className="h-6 w-6" />
+                    <span className="sr-only">Instagram</span>
                   </a>
                 </div>
               </div>

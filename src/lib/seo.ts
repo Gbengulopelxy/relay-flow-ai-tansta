@@ -178,15 +178,19 @@ export const PAGES: Record<string, PageSeo> = {
 /**
  * Business contact details (NAP). Shown in the footer and marked up in
  * schema so search engines and AI assistants can read them.
- * TODO: add `address` and `openingHours` once confirmed by the owner.
+ * The office is home-based, so no street address is published (matches
+ * Google's guidance for service-area businesses); only the country is.
  */
 export const BUSINESS = {
   phone: "+447700179444",
   phoneDisplay: "+44 7700 179444",
   email: "gbenga@relayflowai.net",
+  googleBusinessProfile: "https://share.google/rHW9EAcTYWaqQBolV",
   sameAs: [
-    "https://www.facebook.com/share/1GFcTEQNcJ/",
+    "https://www.facebook.com/profile.php?id=61570957714346",
+    "https://www.instagram.com/relay_flow_ai/",
     "https://www.linkedin.com/in/gbenga-aduroja-4ba019149",
+    "https://share.google/rHW9EAcTYWaqQBolV",
   ],
 };
 
@@ -203,6 +207,22 @@ const organization = {
   telephone: BUSINESS.phone,
   email: BUSINESS.email,
   sameAs: BUSINESS.sameAs,
+  hasMap: BUSINESS.googleBusinessProfile,
+  address: { "@type": "PostalAddress", addressCountry: "GB" },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+    ],
+    opens: "00:00",
+    closes: "23:59",
+  },
   areaServed: [
     { "@type": "Country", name: "United Kingdom" },
     { "@type": "Country", name: "United States" },
@@ -225,6 +245,20 @@ const organization = {
     telephone: BUSINESS.phone,
     email: BUSINESS.email,
     availableLanguage: "English",
+    hoursAvailable: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
+      opens: "00:00",
+      closes: "23:59",
+    },
     areaServed: ["GB", "US", "CA", "AU"],
   },
 };
