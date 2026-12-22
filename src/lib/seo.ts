@@ -1,4 +1,5 @@
 import { faqs } from "@/components/faq-data";
+import { SERVICE_DETAILS } from "@/components/service-details-data";
 
 /**
  * Server-rendered SEO for every route.
@@ -340,6 +341,18 @@ function schemaFor(path: string, page: PageSeo, url: string, image: string) {
       provider: { "@id": `${SITE_URL}/#organization` },
       areaServed: organization.areaServed,
     });
+    const detail = SERVICE_DETAILS[path];
+    if (detail) {
+      graph.push({
+        "@type": "FAQPage",
+        "@id": `${url}#faq`,
+        mainEntity: detail.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.question,
+          acceptedAnswer: { "@type": "Answer", text: f.answer },
+        })),
+      });
+    }
   }
 
   if (page.type === "article") {

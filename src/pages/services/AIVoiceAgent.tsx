@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reviews } from "@/components/Reviews";
+import { ServiceDetails } from "@/components/ServiceDetails";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/lib/router-compat";
 import { CheckCircle2 } from "lucide-react";
@@ -94,6 +95,7 @@ const AIVoiceAgent = () => {
         </div>
       </section>
 
+      <ServiceDetails path="/services/ai-voice-agent" />
       <Reviews />
 
       {/* CTA Section */}
