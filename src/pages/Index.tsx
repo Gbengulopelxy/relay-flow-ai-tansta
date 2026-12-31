@@ -8,7 +8,7 @@ import { Values } from "@/components/Values";
 import { Guarantee } from "@/components/Guarantee";
 import { Ready } from "@/components/Ready";
 import { Footer } from "@/components/Footer";
-import { Reviews } from "@/components/Reviews";
+import { ReviewsWidget } from "@/components/Reviews";
 import { BookConsultation } from "@/components/BookConsultation";
 
 const Index = () => {
@@ -18,7 +18,7 @@ const Index = () => {
       <Hero />
       <Challenges />
       <Solution />
-      <Reviews />
+      <ReviewsWidget />
       <Provide />
       <WhyChooseUs />
       <Values />
