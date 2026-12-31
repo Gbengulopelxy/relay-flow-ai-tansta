@@ -13,13 +13,13 @@ export function FAQ() {
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="flex flex-col lg:flex-row gap-16">
           <div className="lg:w-1/3">
-            <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-bold text-primary mb-6 leading-tight">
               Frequently
               <br />
               asked
               <br />
               questions
-            </h2>
+            </h1>
             <p className="text-gray-600 text-lg">
               Contact us via support if you have any more questions.
             </p>
@@ -35,7 +35,11 @@ export function FAQ() {
                   <AccordionTrigger className="text-left font-semibold text-gray-900 hover:no-underline py-6">
                     {faq.question}
                   </AccordionTrigger>
-                  <AccordionContent className="text-gray-600 leading-relaxed pb-6">
+                  {/* forceMount keeps answers in the HTML so Google can read them */}
+                  <AccordionContent
+                    forceMount
+                    className="text-gray-600 leading-relaxed pb-6"
+                  >
                     {faq.answer}
                   </AccordionContent>
                 </AccordionItem>

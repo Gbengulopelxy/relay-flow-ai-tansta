@@ -322,7 +322,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
       },
       {
         title: "Catch problems early",
-        text: "Unhappy customers can share feedback privately first, giving you the chance to put things right.",
+        text: "You are alerted as soon as a new review arrives, so you can respond to an unhappy customer quickly and put things right.",
       },
     ],
     idealFor: [
